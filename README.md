@@ -18,9 +18,8 @@ screenshots above are taken in the game.
 
 1. Have a Minecraft 26.3 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
    Modrinth App or Prism Launcher, just pick Fabric when creating the profile.
-2. Get the mod from [Modrinth](https://modrinth.com/mod/clb): in the Modrinth App search for
-   **Centered Loading Bar** and click **Install**, or download the `.jar` and put it in the
-   profile's `mods` folder.
+2. Download the `.jar` from [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) and put it in
+   the profile's `mods` folder.
 3. Start the game. There is nothing to set up.
 
 ## Good to know
@@ -74,10 +73,9 @@ a pasek ładowania stoi na środku ekranu, tam gdzie było logo, zamiast samotni
 krawędzi. Zmienia tylko wygląd ekranu ładowania — nic w samej grze.
 
 Instalacja: profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/) (w Modrinth App
-albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem mod z
-[Modrinth](https://modrinth.com/mod/clb) — w Modrinth App wyszukaj **Centered Loading Bar**
-i kliknij **Install** albo wrzuć pobrany plik `.jar` do folderu `mods`. Niczego nie trzeba
-ustawiać.
+albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem plik `.jar`
+z [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) do folderu `mods`.
+Niczego nie trzeba ustawiać.
 
 - **Fabric API nie jest potrzebne** — wystarczy sam Fabric Loader.
 - **Działa na każdym ekranie ładowania** — przy starcie gry i przy przeładowaniu zasobów (zmiana
