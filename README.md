@@ -70,23 +70,63 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 Mały mod Fabric do Minecrafta 26.3, który porządkuje ekran ładowania: logo Mojang Studios znika,
 a pasek ładowania stoi na środku ekranu, tam gdzie było logo, zamiast samotnie przy dolnej
-krawędzi. Zmienia tylko wygląd ekranu ładowania — nic w samej grze.
+krawędzi. Zmienia tylko wygląd ekranu ładowania, nic w samej grze.
 
-Instalacja: profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/) (w Modrinth App
-albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem plik `.jar`
-z [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) do folderu `mods`.
-Niczego nie trzeba ustawiać.
+<p><img src="src/main/resources/assets/centered-loading-bar/icon.png" width="160" alt="Ikona Centered Loading Bar"></p>
 
-- **Fabric API nie jest potrzebne** — wystarczy sam Fabric Loader.
-- **Działa na każdym ekranie ładowania** — przy starcie gry i przy przeładowaniu zasobów (zmiana
-  paczek, F3+T).
-- **Działa z opcją Monochromatyczne logo** (Ułatwienia dostępu) — tło jest wtedy czarne, logo dalej
-  schowane, pasek dalej na środku.
-- **Dogaduje się z [Reimagined Intro](https://modrinth.com/mod/reimagined-intro)** — oba mogą być
+![Ekran ładowania vanilli obok Centered Loading Bar](screenshots/comparison.png)
+
+Sprawdzony na MacBooku Air M1 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, październik 2026;
+zrzuty wyżej są zrobione w grze.
+
+### Instalacja
+
+1. Przygotuj profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
+   albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu.
+2. Pobierz plik `.jar` z [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest)
+   i wrzuć go do folderu `mods` profilu.
+3. Uruchom grę. Niczego nie trzeba ustawiać.
+
+### Dobrze wiedzieć
+
+- **Fabric API nie jest potrzebne.** Mod używa tylko Fabric Loadera, więc nie dokłada do profilu
+  nic więcej.
+- **Działa na każdym ekranie ładowania**: przy starcie gry i przy przeładowaniu zasobów (zmiana
+  paczek zasobów, F3+T).
+- **Opcja Monochromatyczne logo też działa.** Gdy w Ułatwieniach dostępu jest włączone
+  Monochromatyczne logo, ekran jest czarny zamiast czerwonego; logo dalej jest schowane, a pasek
+  dalej na środku.
+- **Dogaduje się z [Reimagined Intro](https://modrinth.com/mod/reimagined-intro).** Oba mogą być
   zainstalowane naraz.
-- **Tylko po stronie klienta** — serwer go nie potrzebuje.
-- **Aktualizacja Minecrafta nie wysypie przez niego gry** — jeśli Mojang zmieni ekran ładowania,
-  mod po prostu przestanie działać, dopóki nie dostanie aktualizacji.
+- **Tylko po stronie klienta.** Serwery go nie potrzebują i go nie zauważają.
+- **Przyszła aktualizacja Minecrafta nie wysypie przez niego gry.** Jeśli Mojang zmieni ekran
+  ładowania, mod po prostu przestanie cokolwiek robić, dopóki nie dostanie aktualizacji.
 
-Licencja MIT. To nie jest oficjalny produkt Minecraft; nie jest zatwierdzony przez Mojang ani
-Microsoft ani z nimi powiązany.
+### Budowanie
+
+Gradle potrzebuje do startu JDK 17 albo nowszego, a JDK 25 do budowania pobiera sam:
+
+```
+./gradlew build
+```
+
+Mod ląduje w `build/libs/`.
+
+### Wysyłanie na Modrinth
+
+Podbij `version` w `gradle.properties`, potem:
+
+```
+CHANGELOG="co się zmieniło" ./gradlew build modrinth
+```
+
+Token jest czytany z `MODRINTH_TOKEN`, a jeśli go nie ma, z `~/.config/modrinth/token`; potrzebuje
+uprawnień Create versions, Read versions i Write versions. Po wysłaniu wersja sama dostaje oznaczenie
+„tylko klient”. Dodaj `-PmodrinthDebug`, żeby zobaczyć, co zostałoby wysłane, bez wysyłania.
+
+### Licencja
+
+MIT, zobacz [LICENSE](LICENSE).
+
+To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z
+nimi powiązany.
