@@ -5,7 +5,7 @@ is gone and the loading bar sits in the middle of the screen, where the logo use
 of alone near the bottom. It only changes how the loading screen looks — nothing in the game
 itself.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <p><img src="src/main/resources/assets/centered-loading-bar/icon.png" width="160" alt="Centered Loading Bar icon"></p>
 
