@@ -68,6 +68,8 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
+*[In English above.](#user-content-centered-loading-bar)*
+
 Mały mod Fabric do Minecrafta 26.3, który porządkuje ekran ładowania: logo Mojang Studios znika,
 a pasek ładowania stoi na środku ekranu, tam gdzie było logo, zamiast samotnie przy dolnej
 krawędzi. Zmienia tylko wygląd ekranu ładowania, nic w samej grze.
