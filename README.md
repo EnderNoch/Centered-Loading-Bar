@@ -1,6 +1,6 @@
 # Centered Loading Bar
 
-A small Fabric mod for Minecraft 26.3 that cleans up the loading screen: the Mojang Studios logo
+A small Fabric mod for Minecraft 26.4 that cleans up the loading screen: the Mojang Studios logo
 is gone and the loading bar sits in the middle of the screen, where the logo used to be, instead
 of alone near the bottom. It only changes how the loading screen looks — nothing in the game
 itself.
@@ -16,7 +16,7 @@ screenshots above are taken in the game.
 
 ## Install
 
-1. Have a Minecraft 26.3 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
+1. Have a Minecraft 26.4 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
    Modrinth App or Prism Launcher, just pick Fabric when creating the profile.
 2. Download the `.jar` from [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) and put it in
    the profile's `mods` folder.
@@ -70,7 +70,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 *[In English above.](#user-content-centered-loading-bar)*
 
-Mały mod Fabric do Minecrafta 26.3, który porządkuje ekran ładowania: logo Mojang Studios znika,
+Mały mod Fabric do Minecrafta 26.4, który porządkuje ekran ładowania: logo Mojang Studios znika,
 a pasek ładowania stoi na środku ekranu, tam gdzie było logo, zamiast samotnie przy dolnej
 krawędzi. Zmienia tylko wygląd ekranu ładowania, nic w samej grze.
 
@@ -83,7 +83,7 @@ zrzuty wyżej są zrobione w grze.
 
 ### Instalacja
 
-1. Przygotuj profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
+1. Przygotuj profil Minecraft 26.4 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
    albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu.
 2. Pobierz plik `.jar` z [Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest)
    i wrzuć go do folderu `mods` profilu.
